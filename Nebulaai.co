@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Sign Up - Effortless Business</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "gold-accent": "#D4AF37","gold-light": "#F3E5AB","beige-bg": "#F9F8F4","beige-surface": "#FFFFFF","beige-border": "#EAE4DC","text-primary": "#2D2A26","text-secondary": "#8C867D","input-bg": "#FAFAFA",
+                    },
+                    fontFamily: {
+                        "serif": ["Playfair Display", "serif"],
+                        "sans": ["Inter", "sans-serif"]
+                    },
+                    boxShadow: {
+                        "soft": "0 4px 20px -2px rgba(212, 175, 55, 0.1)",
+                        "input": "0 2px 4px rgba(0,0,0,0.02)"
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+            background-image: radial-gradient(circle at 100% 0%, #fcfbf7 0%, #F9F8F4 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-beige-bg font-sans text-text-primary antialiased selection:bg-gold-accent/20 selection:text-gold-accent">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto px-8 py-10">
+<header class="flex flex-col items-center justify-center pt-8 pb-6">
+<div class="mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-white to-gold-light/20 shadow-soft border border-gold-accent/20">
+<span class="material-symbols-outlined text-gold-accent" style="font-size: 32px; font-weight: 300;">diamond</span>
+</div>
+<div class="text-center space-y-3">
+<h1 class="text-text-primary text-3xl font-serif font-semibold tracking-tight">
+                    Effortless Business
+                </h1>
+<p class="text-text-secondary text-sm font-light leading-relaxed max-w-[260px] mx-auto">
+                    Curated AI intelligence for the modern entrepreneur.
+                </p>
+</div>
+</header>
+<form class="mt-6 flex flex-col gap-6 w-full" onsubmit="event.preventDefault();">
+<div class="group">
+<label class="block text-xs uppercase tracking-widest font-semibold text-text-secondary mb-2 pl-1">Full Name</label>
+<div class="relative transition-all duration-300">
+<input class="w-full h-12 rounded-xl border border-beige-border bg-white px-4 text-base text-text-primary placeholder:text-gray-300 focus:border-gold-accent/50 focus:ring-4 focus:ring-gold-accent/5 focus:outline-none transition-all shadow-input hover:border-gold-accent/30" placeholder="John Doe" type="text"/>
+</div>
+</div>
+<div class="group">
+<label class="block text-xs uppercase tracking-widest font-semibold text-text-secondary mb-2 pl-1">Email</label>
+<div class="relative transition-all duration-300">
+<input class="w-full h-12 rounded-xl border border-beige-border bg-white px-4 text-base text-text-primary placeholder:text-gray-300 focus:border-gold-accent/50 focus:ring-4 focus:ring-gold-accent/5 focus:outline-none transition-all shadow-input hover:border-gold-accent/30" placeholder="name@company.com" type="email"/>
+</div>
+</div>
+<div class="group">
+<label class="block text-xs uppercase tracking-widest font-semibold text-text-secondary mb-2 pl-1">Password</label>
+<div class="relative transition-all duration-300">
+<input class="w-full h-12 rounded-xl border border-beige-border bg-white px-4 pr-12 text-base text-text-primary placeholder:text-gray-300 focus:border-gold-accent/50 focus:ring-4 focus:ring-gold-accent/5 focus:outline-none transition-all shadow-input hover:border-gold-accent/30" placeholder="••••••••" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gold-accent transition-colors cursor-pointer" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility_off</span>
+</button>
+</div>
+</div>
+<button class="mt-4 w-full h-14 rounded-xl bg-gradient-to-r from-[#2D2A26] to-[#45413B] text-white text-[15px] font-medium tracking-wide shadow-lg shadow-gray-200 hover:shadow-xl hover:scale-[1.01] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2 group">
+<span>Create Account</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</form>
+<div class="mt-8 mb-6 relative">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-beige-border"></div>
+</div>
+<div class="relative flex justify-center">
+<span class="bg-beige-bg px-4 text-[11px] font-semibold text-text-secondary uppercase tracking-widest">Or join with</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex h-12 items-center justify-center gap-2 rounded-xl border border-beige-border bg-white hover:bg-gray-50 hover:border-gold-accent/30 transition-all duration-300 shadow-sm">
+<img alt="Google logo" class="h-5 w-5 opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8CNFt7h1Nj92pclymPWqyi5J8wOIcVV5nQVscYTNorrClCQ0avFIUwv6pSqMIBh7CaLv_SG2rZE1Bvuf2A0Xzvb8UVhtCmJuccMM5XFDWbaNbyXZRzq-ws4uiT8t4yb1dL77omYAGD5oHIob0i6VzvRU2aQ7eg_cXetrsBoN_uT-WB1SO01KUeHy7cD9VCPvZI1FA_X4-liE-xqRgfJoY9YwLYpR_B0Aru7-OGm1XHnkc-85wt5ozV5Q_GyTTS3jnSLJaXXBkWVB1"/>
+<span class="text-sm font-medium text-text-primary">Google</span>
+</button>
+<button class="flex h-12 items-center justify-center gap-2 rounded-xl border border-beige-border bg-white hover:bg-gray-50 hover:border-gold-accent/30 transition-all duration-300 shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-text-primary">star</span>
+<span class="text-sm font-medium text-text-primary">Apple</span>
+</button>
+</div>
+<div class="mt-auto pt-8 text-center">
+<p class="text-sm text-text-secondary font-light">
+                Already have an account? 
+                <a class="font-medium text-gold-accent hover:text-[#B5942D] underline underline-offset-4 decoration-gold-accent/30 hover:decoration-gold-accent transition-all" href="#">Sign In</a>
+</p>
+</div>
+</div>
+
+</body></html>
